@@ -1,0 +1,17 @@
+{
+  "name": "yourname/notification_publisher",
+  "description": "Notification Publisher in PHP (RabbitMQ + REST)",
+  "type": "project",
+  "require": {
+    "php": "^8.0",
+    "php-amqplib/php-amqplib": "^3.0",
+    "slim/slim": "^4.0",
+    "slim/psr7": "^1.5",
+    "vlucas/phpdotenv": "^5.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "NotificationPublisher\\": "src/"
+    }
+  }
+}
